@@ -1,0 +1,18 @@
+{
+  "strategy": "Entity-Level Atomic Chunking (1 Title = 1 Chunk) with Vibe-Enriched Text",
+  "total_chunks": 3000,
+  "total_catalog_records": 3000,
+  "char_length_stats": {
+    "min": 214,
+    "median": 586.0,
+    "p95": 908,
+    "max": 1341
+  },
+  "word_length_stats": {
+    "min": 26,
+    "median": 84.0,
+    "p95": 136,
+    "max": 214,
+    "chunks_over_350_words": 0
+  }
+}

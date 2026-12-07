@@ -1,0 +1,18 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime / generated caches (keep pre-built index strategy configurable later)
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

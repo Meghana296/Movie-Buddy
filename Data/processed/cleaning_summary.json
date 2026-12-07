@@ -1,0 +1,23 @@
+{
+  "source_file": "C:\\Users\\LENOVO\\OneDrive\\Documents\\Movie Buddy\\Data\\movie_buddy_starter_3000.xlsx",
+  "sheet_row_counts": {
+    "Titles": 3000,
+    "Where to watch": 8886,
+    "Data dictionary": 46,
+    "Sources and credits": 5
+  },
+  "titles_breakdown": {
+    "movies": 2477,
+    "series": 523,
+    "unknown_certification_count": 1226,
+    "null_runtime_count": 285,
+    "free_to_watch_count": 710,
+    "has_plot_true_count": 3000
+  },
+  "where_to_watch_breakdown": {
+    "raw_clean_rows": 8886,
+    "unique_title_ids": 3000,
+    "deduped_platform_group_rows": 8742,
+    "unique_platform_groups": 22
+  }
+}
