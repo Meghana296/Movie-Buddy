@@ -7,11 +7,13 @@
 .venv/
 venv/
 __pycache__/
+*.pyc
 *.py[cod]
 *$py.class
 .pytest_cache/
 
-# Local runtime / generated caches (keep pre-built index strategy configurable later)
+# Local runtime / generated caches
+Data/chroma/
 *.log
 *.tmp
 .DS_Store
